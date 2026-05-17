@@ -26,6 +26,8 @@ draft: false
 
 ![Aquí iría una imagen](https://picsum.photos/200/300)
 
+[BAJAR A SECCIÓN DE DIAGRAMAS](#diagramas)
+
 ```para comandos
 def saludar():
   print("Hola mundo");
@@ -49,8 +51,13 @@ Esta es una afirmación que necesita una nota[^2]
 - [ ] Tarea 1
 - [X] Tarea 2
 
-graph TD
-    A[Inicio] --> B{¿Es avanzado?}
-    B -- Sí --> C[Estudiar este manual]
-    B -- No --> D[Volver al básico]
+## Diagramas
+```mermaid
+graph LR
+    A[Formulario Registro] --> B{Validar Datos}
+    B -- Error --> C[Mostrar Alerta]
+    B -- OK --> D[Cifrar Password]
+    D --> E[(Guardar en DB)]
+    E --> F[Enviar Email Confirmación]
+
 
