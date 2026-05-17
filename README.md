@@ -26,8 +26,17 @@ def saludar():
 >Esto es una cita
 >HOlaaaa
 
+Esta es una afirmación que necesita una nota[^2]
+
+[^2]: Esto es una cita
+
+
+
 ---
 
 | Columna1 | Columna2 | 
 |----------|----------|
 | Fila 1 | Fila 1 |
+
+- [ ] Tarea 1
+- [X] Tarea 2
