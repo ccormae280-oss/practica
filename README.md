@@ -26,6 +26,10 @@ draft: false
 
 ![Aquí iría una imagen](https://picsum.photos/200/300)
 
+| COUMNA1 | COLUMNA2 |
+|---------|----------|
+| FILA 1 | FILA 2 |
+
 [BAJAR A SECCIÓN DE DIAGRAMAS](#diagramas)
 
 ```para comandos
